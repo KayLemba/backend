@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  category: MyString
+  device: MyString
+  serial: MyString
+  asset_location: MyString
+  user_location: MyString
+  estimated_value: 9.99
+
+two:
+  category: MyString
+  device: MyString
+  serial: MyString
+  asset_location: MyString
+  user_location: MyString
+  estimated_value: 9.99
